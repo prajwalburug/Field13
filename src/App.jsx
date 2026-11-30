@@ -16,6 +16,8 @@ import Nav from './components/layout/Nav';
 import Home from './pages/Home';
 import Requests from './pages/Requests';
 import Brand from './pages/Brand';
+import VerticalPage from './pages/VerticalPage';
+import './styles/f13-verticals.css';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import { getCalApi } from '@calcom/embed-react';
@@ -61,6 +63,8 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/brand" element={<Brand />} />
+          {/* Vertical landing pages for outreach. Not linked from the main site. */}
+          <Route path="/for/:slug" element={<VerticalPage />} />
           <Route path="/requests" element={SHOW_VOTE ? <Requests /> : <Navigate to="/" replace />} />
           {/* The site is one page now. Old links (systems, about, agencies, pricing, insights...) land on it. */}
           <Route path="/agencies" element={<Navigate to="/#agencies" replace />} />
