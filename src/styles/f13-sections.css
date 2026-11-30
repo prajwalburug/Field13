@@ -105,3 +105,6 @@
 .f13-final-card-solo { grid-template-columns: 1fr; padding: 4rem 3.5rem; text-align: left; }
 .f13-final-card-solo .f13-final-copy { max-width: 720px; }
 @media (max-width: 640px) { .f13-final-card-solo { padding: 2.5rem 1.5rem; } }
+
+/* One founder card: keep it the width of one column of the old two-up grid. */
+.f13-team-grid-solo { grid-template-columns: minmax(0, 1fr); max-width: 760px; }

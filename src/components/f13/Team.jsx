@@ -1,18 +1,7 @@
 const founders = [
   {
-    name: 'Prajwal',
-    role: 'Founder',
-    title: 'Builds the systems',
-    photo: '/media/prajwal.jpg',
-    alt: 'Portrait of Prajwal against a blue background',
-    lead: 'Engineer by background. Designs each system around how your team works, builds it in your accounts and trains it with your people.',
-    points: [
-      { text: 'Finalist, AI Marketing Kombat (Season 1)', note: 'A UK competition where marketers solve brand briefs with AI. Final entry: a creative-performance dashboard whose AI summary checks every number it writes.' }
-    ]
-  },
-  {
     name: 'Subhajit Dutta',
-    role: 'Co-founder',
+    role: 'Founder',
     title: 'Runs paid acquisition and funnels',
     photo: '/media/subhajit.jpg',
     alt: 'Subhajit Dutta speaking at a desk during an event',
@@ -30,12 +19,12 @@ const Team = () => {
     <section className="f13-sheet f13-sheet-graphite f13-team" id="founders">
       <div className="f13-wrap">
         <div className="f13-team-head">
-          <div className="f13-label">Founders</div>
+          <div className="f13-label">Founder</div>
           <h2 className="f13-h2">Who we are</h2>
           <p className="f13-lede f13-team-lede">We’ve managed 7-figure Meta ad spend and engineered AI marketing workflows for growth-stage startups.</p>
         </div>
 
-        <div className="f13-team-grid">
+        <div className="f13-team-grid f13-team-grid-solo">
           {founders.map((f) => (
             <article className="f13-person" key={f.name}>
               <div className="f13-person-photo">

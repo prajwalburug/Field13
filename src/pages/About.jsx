@@ -18,7 +18,7 @@ const About = () => {
         tag="About"
         eyebrow="Who we are"
         title={<>Plenty of teams can make one AI ad.<br /><em>Few ship good ones every week.</em></>}
-        lede="Field13 builds the engine that gets you there, then runs it with you. Two founders: one builds the creative systems, the other has spent the ad budgets."
+        lede="Field13 builds the engine that gets you there, then runs it with you. Led by Subhajit Dutta, who has spent the ad budgets and knows which creative pays back."
       />
 
       <Team />

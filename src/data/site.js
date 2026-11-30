@@ -74,7 +74,7 @@ export const comparison = [
   { topic: 'Quality', them: 'Checked by eye before launch', us: 'Every change gated by an eval suite' },
   { topic: 'Failures', them: 'Found by your team, weeks later', us: 'Traced in LangSmith or Langfuse, alerted, fixed within a day' },
   { topic: 'Data', them: 'Pasted into shared public endpoints', us: 'Your cloud, zero-retention model endpoints, PII redacted' },
-  { topic: 'Who builds it', them: 'Generalist operators', us: 'The two founders, named on every account' },
+  { topic: 'Who builds it', them: 'Generalist operators', us: 'The founder, named on every account' },
   { topic: 'Ownership', them: 'Lives in their accounts', us: 'Code, prompts, evals and data stay yours' }
 ];
 
