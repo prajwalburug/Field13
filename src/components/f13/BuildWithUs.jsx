@@ -21,7 +21,7 @@ const fit = [
 ];
 const steps = [
   { n: '01', name: 'Apply', body: 'Tell us who you are and what you would build.' },
-  { n: '02', name: 'Call', body: 'A call with Prajwal or Subhajit to see if it fits.' },
+  { n: '02', name: 'Call', body: 'A call with Subhajit to see if it fits.' },
   { n: '03', name: 'Build', body: 'Pick a system from the race and build it with us.' }
 ];
 
