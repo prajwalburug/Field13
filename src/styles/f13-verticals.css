@@ -1,0 +1,29 @@
+/* Vertical landing pages (/for/<slug>): only what the shared homepage classes don't cover. */
+.vp .f13-page-hero .f13-actions { margin-top: 2rem; }
+.vp .f13-page-hero .f13-cta-note { margin-top: 0.9rem; }
+
+/* Three steps, not the homepage's four. */
+.vp .vp-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* "Try this": one test the reader can run on their own business. */
+.vp-check {
+  margin: 1.25rem 0 0;
+  padding: 1.1rem 1.3rem;
+  border-radius: var(--f13-radius-card);
+  border: 1px solid var(--f13-ink-12);
+  background: var(--f13-white);
+  display: flex;
+  gap: 1.25rem;
+  align-items: baseline;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--f13-ink);
+}
+.vp-check .f13-label { flex: none; margin: 0; }
+
+@media (max-width: 900px) {
+  .vp .vp-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .vp-check { flex-direction: column; gap: 0.4rem; }
+}

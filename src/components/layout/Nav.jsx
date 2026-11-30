@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { calProps } from '../../data/site';
 import Logo from '../ui/Logo';
 
@@ -11,8 +11,17 @@ const links = [
   { href: '/#faq', label: 'FAQ' }
 ];
 
+// Landing pages (/for/<slug>) keep visitors on the page: their links jump to that page's own sections.
+const landingLinks = [
+  { href: '#systems', label: 'What we build' },
+  { href: '#how', label: 'How it works' },
+  { href: '#faq', label: 'FAQ' }
+];
+
 const Nav = () => {
   const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+  const navLinks = pathname.startsWith('/for/') ? landingLinks : links;
   const close = () => setOpen(false);
 
   // Stop the page scrolling behind the open mobile menu.
@@ -29,7 +38,7 @@ const Nav = () => {
         </Link>
 
         <nav className={`f13-nav-links${open ? ' is-open' : ''}`} aria-label="Main">
-          {links.map((l) => (
+          {navLinks.map((l) => (
             <a key={l.label} href={l.href} onClick={close}>{l.label}</a>
           ))}
           <a {...calProps} className="f13-btn f13-btn-light f13-nav-cta-mobile" onClick={(e) => { calProps.onClick(e); close(); }}>

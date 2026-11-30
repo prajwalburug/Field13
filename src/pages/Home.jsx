@@ -45,10 +45,11 @@ const runModes = [
   }
 ];
 
+// Agencies buy systems for running their own agency. No white label or reselling for now.
 const agencyRoutes = [
-  { name: 'Under your brand', body: 'You offer the system under your own brand. We build it and keep it working in the background.' },
-  { name: 'As your named partner', body: 'You bring us in as your AI partner, by name, alongside your team.' },
-  { name: 'By referral', body: 'You introduce a client who needs it. We take it from there.' }
+  { name: 'Deliver more per client', body: 'Ad and UGC variants, captions and sizes for the accounts you run. Your editors and strategists ship more, without another hire.' },
+  { name: 'Reports that build themselves', body: 'Client reports pulled from the ad accounts automatically, on your branding, with the next brief suggested.' },
+  { name: 'A steady flow of new clients', body: 'Outreach to your ideal clients and fast follow-up on every lead, so growth doesn’t depend on referrals.' }
 ];
 
 const faq = [
@@ -164,8 +165,8 @@ const Home = () => (
       <div className="f13-wrap">
         <div className="hm-agencies-head">
           <div className="f13-label">For agencies</div>
-          <h2 className="f13-h2">Run an agency? <em>Offer this to your clients.</em></h2>
-          <p className="f13-lede">Three ways to work with us. We walk you through each one on the call.</p>
+          <h2 className="f13-h2">Run an agency? <em>Use it to run yours.</em></h2>
+          <p className="f13-lede">Systems built for your own agency: win more clients and deliver more with the team you have.</p>
         </div>
         <div className="f13-cards hm-cards-3">
           {agencyRoutes.map((r, i) => (
